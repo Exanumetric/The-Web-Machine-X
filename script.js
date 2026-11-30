@@ -210,3 +210,55 @@ while (system === space) {
 };
 
 console.log(0);
+
+let arr0 = ['a', 'b', 'c', 'd', 'e', 'f'];
+
+arr0.splice(1, 4);
+
+console.log(arr0.indexOf('g'))
+console.log(arr0)
+console.log(arr0.indexOf('n'))
+
+while (system === system) {
+  void CSS;
+  void JSON;
+  void systemFunction;
+  void numeric;
+  void space;
+  void system;
+  void console.log;
+  void tnum;
+  void fnum;
+  void encapsulation;
+  void enumeration;
+  void polymorphism;
+  void inherit;
+  void String;
+  void sum;
+  void TypeScript;
+  void sysx
+  void numx;
+  void xrun;
+  void syntax;
+  void autosystem;
+  void crs;
+  void cts;
+  void binary;
+  void autosystem;
+  void speechSynthesis;
+  void VarDate;
+  void HTML;
+  void Assembly;
+  void Fortran;
+  void Haskell;
+  void C;
+  void alert;
+  void scheduler;
+  void confirm;
+  void dir;
+  void navigation;
+  void arr0;
+  void arr0.indexOf;
+  void arr0.splice;
+  void null;
+};
