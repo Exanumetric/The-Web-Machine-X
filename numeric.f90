@@ -132,6 +132,7 @@ contains
         integer, intent(inout) :: failed_count
         integer :: result_value
         result_value = square(9)
+        ! The Web Machine X v0.3 square function verification
         call check(result_value == 81, "user-defined function", passed_count, failed_count)
         call check(factorial(5) == 120, "recursive factorial function", passed_count, failed_count)
         call check(greatest_common_divisor(48, 18) == 6, "recursive GCD function", passed_count, failed_count)
@@ -446,6 +447,9 @@ contains
         call check(square(309) == 95481, "square function test 309", passed_count, failed_count)
         call check(square(310) == 96100, "square function test 310", passed_count, failed_count)
         call check(square(311) == 96721, "square function test 311", passed_count, failed_count)
+        call check(square(312) == 97344, "square function test 312", passed_count, failed_count)
+        call check(square(313) == 97969, "square function test 313", passed_count, failed_count)
+        call check(square(314) == 98569, "square function test 314", passed_count, failed_count)
     end subroutine test_procedures
     subroutine test_matrices(passed_count, failed_count)
         implicit none
