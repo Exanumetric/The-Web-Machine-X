@@ -124,7 +124,7 @@ contains
         call check(trim(language) == "Fortran", "TRIM intrinsic", passed_count, failed_count)
         call check(len_trim(language) == 7, "LEN_TRIM intrinsic", passed_count, failed_count)
         call check(position == 5, "INDEX intrinsic", passed_count, failed_count)
-        call check(trim(language // " Lab") == "Fortran Lab", "string concatenation", passed_count, failed_count)
+        call check(trim(language) // " Lab" == "Fortran Lab", "string concatenation", passed_count, failed_count)
     end subroutine test_strings
     subroutine test_procedures(passed_count, failed_count)
         implicit none
@@ -449,13 +449,23 @@ contains
         call check(square(311) == 96721, "square function test 311", passed_count, failed_count)
         call check(square(312) == 97344, "square function test 312", passed_count, failed_count)
         call check(square(313) == 97969, "square function test 313", passed_count, failed_count)
-        call check(square(314) == 98569, "square function test 314", passed_count, failed_count)
+        call check(square(314) == 98596, "square function test 314", passed_count, failed_count)
         call check(square(315) == 99225, "square function test 315", passed_count, failed_count)
         call check(square(316) == 99856, "square function test 316", passed_count, failed_count)
         call check(square(317) == 100489, "square function test 317", passed_count, failed_count)
         call check(square(318) == 101124, "square function test 318", passed_count, failed_count)
         call check(square(319) == 101761, "square function test 319", passed_count, failed_count)
         call check(square(320) == 102400, "square function test 320", passed_count, failed_count)
+        call check(square(321) == 103041, "square function test 321", passed_count, failed_count)
+        call check(square(322) == 103684, "square function test 322", passed_count, failed_count)
+        call check(square(323) == 104329, "square function test 323", passed_count, failed_count)
+        call check(square(324) == 104976, "square function test 324", passed_count, failed_count)
+        call check(square(325) == 105625, "square function test 325", passed_count, failed_count)
+        call check(square(326) == 106276, "square function test 326", passed_count, failed_count)
+        call check(square(327) == 106929, "square function test 327", passed_count, failed_count)
+        call check(square(328) == 107584, "square function test 328", passed_count, failed_count)
+        call check(square(329) == 108241, "square function test 329", passed_count, failed_count)
+        call check(square(330) == 108900, "square function test 330", passed_count, failed_count)
     end subroutine test_procedures
     subroutine test_matrices(passed_count, failed_count)
         implicit none
