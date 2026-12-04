@@ -1,4 +1,5 @@
--module(wmx_engine).
+-module(enternum).
+-compile(nowarn_unused_function).
 -export([
     main/1,
     start/0,
@@ -945,6 +946,7 @@ group_languages_by_category() ->
         supported_languages()
     ).
 
+% Start
 %% Rolling window helpers for metrics
 latest_sample([]) ->
     none;
