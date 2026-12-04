@@ -14,7 +14,7 @@ import java.util.concurrent.atomic.AtomicLong
 import scala.collection.mutable
 import scala.util.Try
 
-object WebMachineXScalaCore:
+object filenum:
   val ProductName = "The Web Machine X"
   val Version = "0.3"
   val DefaultMaxTabs = 32
@@ -531,10 +531,6 @@ object WebMachineXScalaCore:
         runtime.close()
       case Outcome(_, message) =>
         System.err.println(s"Self-check failed: $message")
-
-object filenum:
-  def main(args: Array[String]): Unit =
-    WebMachineXScalaCore.main(args)
 
 /**
  * Extension contract catalog
