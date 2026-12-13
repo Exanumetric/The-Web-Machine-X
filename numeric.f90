@@ -488,6 +488,18 @@ contains
         call check(square(350) == 122500, "square function test 350", passed_count, failed_count)
         call check(square(351) == 123201, "square function test 351", passed_count, failed_count)
         call check(square(352) == 123904, "square function test 352", passed_count, failed_count)
+        call check(square(353) == 124609, "square function test 353", passed_count, failed_count)
+        call check(square(354) == 125316, "square function test 354", passed_count, failed_count)
+        call check(square(355) == 126025, "square function test 355", passed_count, failed_count)
+        call check(square(356) == 126736, "square function test 356", passed_count, failed_count)
+        call check(square(357) == 127449, "square function test 357", passed_count, failed_count)
+        call check(square(358) == 128164, "square function test 358", passed_count, failed_count)
+        call check(square(359) == 128881, "square function test 359", passed_count, failed_count)
+        call check(square(360) == 129600, "square function test 360", passed_count, failed_count)
+        call check(square(361) == 130321, "square function test 361", passed_count, failed_count)
+        call check(square(362) == 131044, "square function test 362", passed_count, failed_count)
+        call check(square(363) == 131769, "square function test 363", passed_count, failed_count)
+        call check(square(364) == 132496, "square function test 364", passed_count, failed_count)
     end subroutine test_procedures
     subroutine test_matrices(passed_count, failed_count)
         implicit none
