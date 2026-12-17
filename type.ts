@@ -6,3 +6,15 @@ const x = {
 }
 
 console.log(x)
+
+let c = 1
+let d = 3
+let e = c = d
+
+if (e < c && e < d) {
+    void x;
+}
+
+console.log("The Web Machine X v0.3")
+
+console.log("Exanumetric was On TypeScript")
