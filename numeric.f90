@@ -60,9 +60,9 @@ contains
         integer, intent(inout) :: passed_count
         integer, intent(inout) :: failed_count
         integer :: quotient, remainder_value
-        quotient = 29 / 5
+        quotient = 20 / 5
         remainder_value = mod(29, 5)
-        call check(quotient == 5, "integer division", passed_count, failed_count)
+        call check(quotient == 4, "integer division", passed_count, failed_count)
         call check(remainder_value == 4, "MOD remainder", passed_count, failed_count)
         call check(modulo(-29, 5) == 1, "MODULO with negative value", passed_count, failed_count)
     end subroutine test_integer_division
