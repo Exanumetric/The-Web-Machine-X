@@ -40,7 +40,7 @@ section .bss
     last_r resq 1
 
 section .text
-global _start
+    global _start
 
 _start:
     lea rsi, [rel title]
