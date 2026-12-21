@@ -1,0 +1,36 @@
+[info]
+title = "The Web Machine X"
+ver = "v0.3"
+port = 5611
+
+[machineweb]
+system = true
+mount = true
+root = true
+core = 6110
+
+[server]
+servercode = 10019920
+
+[config]
+systemconfig = true
+script = true
+binary = true
+
+[languages]
+languages = 46
+
+[compatibility]
+thinkpad-linux = true
+vaio-linux = true
+chromebook = true
+thinkbook-linux = true
+framework-laptop-linux = true
+toughbook-linux = true
+toughpad-linux = true
+panasonic-lets-note-linux = true
+
+[OS]
+linux = true
+bsd = true
+mac-edition = true
