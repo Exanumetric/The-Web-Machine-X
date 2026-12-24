@@ -1,6 +1,6 @@
 [info]
 title = "The Web Machine X"
-ver = "v0.3"
+ver = "v0.4"
 port = 5611
 
 [machineweb]
