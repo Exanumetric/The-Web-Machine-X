@@ -334,7 +334,7 @@ predicate_complexity(audit_stack,         'O(N log N) uniqueness + full scan').
 
 print_banner :-
     writeln('===================================================================='),
-    writeln(' The Web Machine X v0.3 - Prolog Logic Registry & Inference Engine'),
+    writeln(' The Web Machine X v0.4 - Prolog Logic Registry & Inference Engine'),
     writeln(' Solo Author | Zero Proprietary Dependencies | Linux Stack'),
     writeln('====================================================================').
 
