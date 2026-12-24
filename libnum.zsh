@@ -14,7 +14,7 @@ setopt NO_UNSET
 # ------------------------------------------------------------
 
 readonly PROJECT="The Web Machine X"
-readonly VERSION="v0.3"
+readonly VERSION="v0.4"
 readonly DEVELOPER="Exanumetric"
 
 typeset -a LANGUAGES=(
