@@ -6,7 +6,7 @@ Target: WMX v0.3 (Multi-Language Software Ecosystem)
 ###
 
 # ===== CONSTANTS & CONFIG =====
-WMX_VERSION = "0.3"
+WMX_VERSION = "0.4"
 WMX_AUTHOR  = "Exanumetric"
 WMX_MACHINE = "John McDortney"
 WMX_OS      = "Fedora Linux"
