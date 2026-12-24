@@ -4,7 +4,7 @@
  */
 
 String welcome() {
-    return "Welcome to The Web Machine X v0.3";
+    return "Welcome to The Web Machine X v0.4";
 }
 
 long square(long value) {
