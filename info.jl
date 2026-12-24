@@ -12,8 +12,8 @@ module WMXJuliaShowcase
 export run_demo, greet, Vec2, Circle, Dataset
 
 const WMX_NAME = "The Web Machine X"
-const WMX_VERSION = "v0.3"
-const JULIA_EDITION = "v0.3 language showcase"
+const WMX_VERSION = "v0.4"
+const JULIA_EDITION = "v0.4 language showcase"
 
 """Print a short greeting and return it."""
 function greet(name::AbstractString = "developer")
