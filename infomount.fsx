@@ -94,7 +94,7 @@ let display (value: string) =
 
 let infomount () =
     display "=========================================="
-    display "    The Web Machine X v0.3 - F# MODULE"
+    display "    The Web Machine X v0.4 - F# MODULE"
     display "=========================================="
 
     display "\n=== ENUMERATION ==="
