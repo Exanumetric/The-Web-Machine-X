@@ -211,7 +211,7 @@ int binarySearch(int[] values, int target)
 void main()
 {
     writeln("================================");
-    writeln("  The Web Machine X v0.3");
+    writeln("  The Web Machine X v0.4");
     writeln("       D SYSTEM MODULE");
     writeln("================================");
 
