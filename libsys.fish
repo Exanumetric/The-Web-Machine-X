@@ -71,7 +71,7 @@ end
 
 function wmx_audit --description "Run full Fish summary for The Web Machine X"
     echo "============================================================"
-    echo "The Web Machine X — Fish Stack Registry"
+    echo "The Web Machine X v0.4 — Fish Stack Registry"
     echo "Entries: "(wmx_count)" | Solo Author: yes | Collaborators: 0"
     echo "============================================================"
     wmx_schedule_status
