@@ -4,7 +4,7 @@
 (* ======================================== *)
 
 let project_name = "THE WEB MACHINE X"
-let project_version = "0.3"
+let project_version = "0.4"
 let developer = "Exanumetric"
 
 let languages = [
