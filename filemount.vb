@@ -10,7 +10,7 @@ Namespace WebMachineX
     Public Module SystemCore
 
         Public Function Welcome() As String
-            Return "Welcome to The Web Machine X v0.3"
+            Return "Welcome to The Web Machine X v0.4"
         End Function
 
         Public Function Square(value As Integer) As Long
