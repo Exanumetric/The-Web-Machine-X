@@ -12,7 +12,7 @@
 ;; ------------------------------------------------------------
 
 (def project-name "The Web Machine X")
-(def project-version "v0.3")
+(def project-version "v0.4")
 (def developer "Exanumetric")
 
 (def languages
