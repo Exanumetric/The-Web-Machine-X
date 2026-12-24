@@ -1,7 +1,7 @@
 import 'dart:math';
 
 // ==================================================
-// The Web Machine X v0.3
+// The Web Machine X v0.4
 // DART MODULE
 // ==================================================
 
@@ -11,7 +11,7 @@ void display(dynamic value) {
 
 void main() {
   display("==========================================");
-  display("  The Web Machine X v0.3 - DART MODULE");
+  display("  The Web Machine X v0.4 - DART MODULE");
   display("==========================================");
 
   // ================================================
