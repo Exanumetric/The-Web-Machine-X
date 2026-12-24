@@ -90,7 +90,7 @@ fun toHexadecimal(number: Int): String {
 // 8. Main program
 fun main() {
 
-    println("===== The Web Machine X v0.3 : KOTLIN =====")
+    println("===== The Web Machine X v0.4 : KOTLIN =====")
 
     // Polymorphism: different subclasses through Shape references
     val shapes: List<Shape> = listOf(
