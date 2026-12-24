@@ -597,6 +597,6 @@ public final class infocore {
     }
     public static void main(String[] args) {
         Result<Boolean> result = selfCheck();
-        System.out.println(result.success() ? "The Web Machine X v0.3: Self-check passed" : result.message());
+        System.out.println(result.success() ? "The Web Machine X v0.4: Self-check passed" : result.message());
     }
 }
