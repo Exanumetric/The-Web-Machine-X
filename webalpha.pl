@@ -9,7 +9,7 @@ use Getopt::Long qw(GetOptions);
 
 my $PROJECT_NAME   = "The Web Machine X";
 my $PROJECT_CODENAME = "WMX";
-my $DEFAULT_VERSION  = "v0.3";
+my $DEFAULT_VERSION  = "v0.4";
 my $MAC_VERSION      = "v0.1";
 my $RESUME_DATE      = "2026-12-18";
 my $PAUSE_UNTIL      = "2026-12-17";
