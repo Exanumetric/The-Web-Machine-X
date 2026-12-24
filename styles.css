@@ -28,11 +28,11 @@
 .div-0b {
     width: 140px;
     height: 140px;
+
     display: flex;
-    
     align-items: center;
     justify-content: center;
-    
+
     border: 2px solid #222;
     border-radius: 12px;
 }
@@ -92,7 +92,7 @@
 }
 
 .div-0g {
-     width: 2px;
+    width: 2px;
     height: 140px;
     background: #222;
 }
@@ -1393,7 +1393,7 @@
     background-color: green;
     border: 80px 80px 80px 80px;
     border-spacing: 20px;
-    border-color: darkgreen;
+    border-color: darkgreen; 
     border-style: dotted;
     border-radius: 20px;
     align-items: justify;
@@ -21391,6 +21391,722 @@
     font-size: 60px;
     text-align: center;
     font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49k {
+    background-color: lightgreen;
+}
+
+.div-49l {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49m {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49n {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49o {
+    background-color: lightgreen;
+}
+
+.div-49p {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49q {
+    background-color: lightgreen;
+}
+
+.div-49r {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49s {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49t {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49u {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49v {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49w {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49x {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49y {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-49z {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: cursive;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50 {
+    background-color: lightgreen;
+}
+
+.div-50a {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50b {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50c {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50d {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50e {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50f {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50g {
+    background-color: lightgreen;
+}
+
+.div-50h {
+    background-color: lightgreen;
+}
+
+.div-50i {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50j {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50k {
+    background-color: lightgreen;
+}
+
+.div-50l {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50m {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50n {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50o {
+    background-color: lightgreen;
+}
+
+.div-50p {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50q {
+    background-color: lightgreen;
+}
+
+.div-50r {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50s {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50t {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50u {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50v {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50w {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50x {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50y {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    font-variant: unset;
+    font-display: inherit;
+    font-style: oblique;
+    border: 100px 100px 100px 100px;
+    border-style: dotted;
+    border-spacing: 20px;
+    border-radius: 20px;
+    border-color: lightgreen;
+    display: block;
+}
+
+.div-50z {
+    padding: 200px 200px 200px 200px;
+    margin: 20px 20px 20px 20px;
+    font-size: 60px;
+    text-align: center;
+    font-family: monospace;
     color: white;
     background-color: green;
     font-weight: bold;
