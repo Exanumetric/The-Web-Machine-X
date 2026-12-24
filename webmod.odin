@@ -8,7 +8,7 @@ import "core:fmt"
  * A clean, self-contained educational collection for Odin.
  */
 
-WMX_VERSION   :: "0.3"
+WMX_VERSION   :: "0.4"
 WMX_MAX_ITEMS :: 32
 
 WmxState :: enum {
