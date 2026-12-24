@@ -2,14 +2,14 @@
     "name": "The Web Machine X",
     "os-compatibility": "Linux",
     "start-date": "Early September 2026",
-    "web-compatibility-for-laptop": "ThinkPad, Panasonic Let's Note, Framework laptop, Chromebooks (but it might be laggy into 15 fps), ThinkBook, Toughbook and Toughpad",
+    "web-compatibility-for-laptop": "ThinkPad, Panasonic Let's Note, Framework laptop, Chromebooks (but it might be laggy into 15 fps), ThinkBook, Toughbook, Vaio laptop and Toughpad",
     "package": {
-        "programming-language-web": "HTML, CSS",
-        "programming-language-web-system": "JavaScript, TypeScript",
-        "programming-language-editor-system": "SCSS, Python, Haskell, Rust",
-        "programming-language-web-data-system": "JSON",
-        "programming-language-system": "Assembly, Fortran, C++, C#, C",
-        "programming-language-total": 8
+        "web-and-markup/config": "HTML, CSS, SCSS, JavaScript, TypeScript, CoffeeScript, EJS, Elm, PHP, JSON, TOML, SQL",
+        "low-level-and-system": "C, C++, Rust, Zig, Odin, D, Assembly, Binary code, HolyC",
+        "functionnal-and-logic": "SCSS, Python, Haskell, Rust",
+        "jvm-net-and-general-purpose": "Java, JShell, Kotlin, Scala, C#, Visual Basic, Dart, Ruby, Python, Crystal, Haxe, Perl",
+        "scientific-legacy-and-shells": "Julia, Octave, COBOL, BASIC, Pascal, Bash, Z shell, Fish",
+        "language-total": 58
     },
     "os-for-editing-web": "Fedora Linux",
     "os-for-web-viewing": "All Linux Distro (include Arch, Gentoo, Fedora, LFS (Linux From Scratch), Slackware, RHEL (Red Hat Enterprise Linux), except Tails OS)",
@@ -110,11 +110,11 @@
     "configFile": "yes",
     "minify": true,
     "plugin": {
-        "version": "0.3"
+        "version": "0.4"
     },
     "inlineSourcesContent": true,
     "online/offline": "yes",
-    "sysver": "0.3",
+    "sysver": "0.4",
     "div": "yes",
     "package-info": {
         "package": {
@@ -136,7 +136,7 @@
     },
     "Figma/Notion-compatibility": "no",
     "Presetation-compatibility": "yes",
-    "envName": "The-Web-Machine-X v0.3",
+    "envName": "The-Web-Machine-X v0.4",
     "isModule": true,
     "outputPath": "The Web Machine X",
     "sourceMaps": true,
