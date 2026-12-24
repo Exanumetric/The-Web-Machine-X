@@ -752,7 +752,7 @@ pub fn main() !void {
 
     try diag.emit(allocator, .info, "demo", "Web Machine X Zig core initialized");
     printStdout(allocator, "============================================================\n", .{});
-    printStdout(allocator, "The Web Machine X v0.3 - ZIG CORE DEMONSTRATION\n", .{});
+    printStdout(allocator, "The Web Machine X v0.4 - ZIG CORE DEMONSTRATION\n", .{});
     printStdout(allocator, "============================================================\n", .{});
     printStdout(allocator, "Profile: {s} | Chassis: {s}\n", .{ cfg.profile_name, cfg.chassis_style });
     printStdout(allocator, "Mount Root: {s} | Target Release: {s}\n", .{ cfg.mount_root, cfg.target_release });
