@@ -6,7 +6,7 @@
  * Some examples use TempleOS-specific APIs.
  */
 
-#define WMX_VERSION 3
+#define WMX_VERSION 4
 #define WMX_MAX_ITEMS 32
 
 #define WMX_STATE_IDLE    0
@@ -16,7 +16,7 @@
 
 U0 WmxBanner()
 {
-    "The Web Machine X v0.3 - HolyC Showcase\n";
+    "The Web Machine X v0.4 - HolyC Showcase\n";
     "HolyC language examples\n";
 }
 
