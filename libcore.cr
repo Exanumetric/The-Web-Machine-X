@@ -147,7 +147,7 @@ end
 
 def main
   puts "========================================"
-  puts "       The Web Machine X v0.3"
+  puts "       The Web Machine X v0.4"
   puts "       CRYSTAL SYSTEM MODULE"
   puts "========================================"
 
