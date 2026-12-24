@@ -15,7 +15,7 @@
 
 (define PROJECT-NAME "The Web Machine X")
 (define PROJECT-CODENAME "WMX")
-(define CORE-VERSION "v0.3")
+(define CORE-VERSION "v0.4")
 (define MAC-EDITION-VERSION "v0.1")
 (define BASH-MILESTONE "wmx_rel_1100() { :; }")
 (define PAUSE-THROUGH-DATE "2026-12-17")
