@@ -15,6 +15,6 @@ if (e < c && e < d) {
     void x;
 }
 
-console.log("The Web Machine X v0.3")
+console.log("The Web Machine X v0.4")
 
 console.log("Exanumetric was On TypeScript")
