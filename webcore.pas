@@ -6,7 +6,7 @@ program main;
 
 const
   WMX_VERSION_MAJOR = 0;
-  WMX_VERSION_MINOR = 3;
+  WMX_VERSION_MINOR = 4;
   WMX_SECTOR_SIZE   = 4096;
   WMX_MAX_PATH      = 1024;
   WMX_ARENA_DEFAULT = 1048576; // 1 MiB static/arena block
