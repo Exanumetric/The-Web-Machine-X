@@ -9,7 +9,7 @@
         "functionnal-and-logic": "SCSS, Python, Haskell, Rust",
         "jvm-net-and-general-purpose": "Java, JShell, Kotlin, Scala, C#, Visual Basic, Dart, Ruby, Python, Crystal, Haxe, Perl",
         "scientific-legacy-and-shells": "Julia, Octave, COBOL, BASIC, Pascal, Bash, Z shell, Fish",
-        "language-total": 58
+        "language-total": 52
     },
     "os-for-editing-web": "Fedora Linux",
     "os-for-web-viewing": "All Linux Distro (include Arch, Gentoo, Fedora, LFS (Linux From Scratch), Slackware, RHEL (Red Hat Enterprise Linux), except Tails OS)",
