@@ -16,7 +16,7 @@ import scala.util.Try
 
 object filenum:
   val ProductName = "The Web Machine X"
-  val Version = "0.3"
+  val Version = "0.4"
   val DefaultMaxTabs = 32
   val DefaultMemoryBudget: Long = 512L * 1024L * 1024L
 
