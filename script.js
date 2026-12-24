@@ -1,3 +1,5 @@
+// @ts-ignore
+
 console.log("Exanumetric was on JavaScript");
 
 let u = 5;
@@ -76,7 +78,7 @@ function numeric() {
 };
 
 let sysname = "The Web Machine X";
-let autosystem = "v0.3";
+let autosystem = "v0.4";
 let tname = sysname + space + autosystem;
 
 console.log(tname)
