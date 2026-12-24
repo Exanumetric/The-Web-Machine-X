@@ -1,3 +1,5 @@
+//@ts-ignore
+
 const x = {
     OS: "Fedora Linux",
     Laptop: "Lenovo ThinkPad X13 Gen 1",
@@ -7,11 +9,11 @@ const x = {
 
 console.log(x)
 
-let c = 1
-let d = 3
-let e = c = d
+let f = 1
+let b = 3
+let g = c = d
 
-if (e < c && e < d) {
+if (f < b && e < d) {
     void x;
 }
 
