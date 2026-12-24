@@ -1215,7 +1215,7 @@
 (define (run-demonstration!)
   (display "============================================================")
   (newline)
-  (display "The Web Machine X v0.3 — SCHEME CORE DEMONSTRATION")
+  (display "The Web Machine X v0.4 — SCHEME CORE DEMONSTRATION")
   (newline)
   (display "============================================================")
   (newline)
