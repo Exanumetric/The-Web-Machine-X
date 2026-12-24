@@ -1,7 +1,7 @@
 ;;;; ============================================
 ;;;; THE WEB MACHINE X
 ;;;; Lisp OOP Architecture Module
-;;;; Version: v0.3 
+;;;; Version: v0.4
 ;;;; ============================================
 
 (defpackage :wmx-oop
@@ -169,7 +169,7 @@
                           :width 10
                           :height 4))))
 
-    (format t "~%===The Web Machine X v0.3===~%")
+    (format t "~%===The Web Machine X v0.4===~%")
 
     (dolist (object objects)
       (describe-shape object))
