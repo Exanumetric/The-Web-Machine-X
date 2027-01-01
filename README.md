@@ -1,7 +1,7 @@
 # The Web Machine X
 This was about The Web Machine X
 
-"The Web Machine X" is the open-source website: 
+"The Web Machine X" is the free and open-source website: 
 - It come with 52 element with Bootstraps as well
 - As it was only compatible for Linux with ThinkPad, Panasonic let's note, Vaio Laptop, Toughbook, Toughpad, Chromebook, Framework laptop and ThinkBook
 - You can learn from it and you can make it but different
